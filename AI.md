@@ -10,9 +10,9 @@
 
    Am folosit raspunsul pentru alegerea temei si organizarea proiectului.
 
-2. **"Hai sa facem totul de la zero."**
+2. **"Hai sa facem totul de la zero,CU EXPLICATIILE NECESARE PE INTELESUL ORICUI."**
 
-   Am folosit raspunsul pentru realizarea proiectului pe etape si pentru a intelege cum se realizeaza fiecare etapa.
+   Am folosit raspunsul pentru realizarea proiectului pe etape si pentru a intelege cum si de ce se realizeaza fiecare etapa.
 
 3. **"Prea complicat il faci, serios."**
 
