@@ -10,11 +10,64 @@ protected:
     int stoc;
 
 public:
-    Produs(string d, double p, int s)
+    Produs()
+    {
+        denumire = "Necunoscut";
+        pret = 0;
+        stoc = 0;
+    }
+
+    Produs(string denumire, double pret, int stoc)
+    {
+        this->denumire = denumire;
+        this->pret = 0;
+        this->stoc = 0;
+        setPret(pret);
+        setStoc(stoc);
+    }
+
+    Produs(const Produs &p)
+    {
+        denumire = p.denumire;
+        pret = p.pret;
+        stoc = p.stoc;
+    }
+
+    virtual ~Produs()
+    {
+        cout << "Produs distrus: " << denumire << endl;
+    }
+
+    string getDenumire()
+    {
+        return denumire;
+    }
+
+    double getPret()
+    {
+        return pret;
+    }
+
+    int getStoc()
+    {
+        return stoc;
+    }
+
+    void setDenumire(string d)
     {
         denumire = d;
-        pret = p;
-        stoc = s;
+    }
+
+    void setPret(double p)
+    {
+        if(p >= 0)
+            pret = p;
+    }
+
+    void setStoc(int s)
+    {
+        if(s >= 0)
+            stoc = s;
     }
 
     virtual void afisare()
