@@ -1,5 +1,6 @@
 #include <iostream>
 #include <string>
+#include <vector>
 using namespace std;
 
 class Produs
@@ -107,13 +108,38 @@ public:
     }
 };
 
+class Magazin
+{
+private:
+    vector<Produs*> produse;
+
+public:
+    void adauga(Produs* p)
+    {
+        produse.push_back(p);
+    }
+
+    void afisare()
+    {
+        for(int i = 0; i < produse.size(); i++)
+            produse[i]->afisare();
+    }
+
+    ~Magazin()
+    {
+        for(int i = 0; i < produse.size(); i++)
+            delete produse[i];
+    }
+};
+
 int main()
 {
-    ProdusAlimentar p1("Lapte", 7.5, 20);
-    ProdusElectronic p2("Telefon", 1500, 5);
+    Magazin m;
 
-    p1.afisare();
-    p2.afisare();
+    m.adauga(new ProdusAlimentar("Lapte", 7.5, 20));
+    m.adauga(new ProdusElectronic("Telefon", 1500, 5));
+
+    m.afisare();
 
     return 0;
 }
