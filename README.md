@@ -47,18 +47,6 @@ Programul se poate rula in Code::Blocks folosind tasta F9.
 
 Fisierul `date.in` trebuie sa se afle in directorul de lucru al programului.
 
-Compilarea din terminal:
-
-```bash
-g++ main.cpp -o magazin.exe
-```
-
-Rularea in Windows:
-
-```powershell
-.\magazin.exe
-```
-
 ---
 
 ## Exemplu de utilizare
